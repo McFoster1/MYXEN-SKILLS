@@ -69,3 +69,16 @@ Avoid default template aesthetics: excessive gradients, glassmorphism everywhere
 
 ## Important
 These skills are guidance, not permission to invent features or data. Follow the MYXEN product requirements and existing project decisions. Where a feature is underspecified, ask one focused question rather than silently inventing business logic.
+
+## Taste Skill — Missing Asset Handling
+The Taste Skill's main SKILL.md and available reference files are the primary design guidance.
+Some optional assets from its original assets directory were intentionally excluded because of their size.
+Do not assume missing assets are available. Do not attempt to reference missing file paths or import nonexistent resources.
+Instead:
+- Use Lucide icons for general interface icons.
+- Use genuine game branding assets where legally and technically appropriate.
+- Build original React components for MYXEN's marketplace, product cards, dashboards and navigation.
+- Use CSS and lightweight animations instead of requiring large 3D objects.
+- Use original, carefully selected gaming imagery for visual sections.
+- Preserve the Taste Skill's visual quality principles even when its optional assets are unavailable.
+Never reduce design quality simply because optional assets are missing.
